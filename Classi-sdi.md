@@ -12,6 +12,13 @@
 
 > Metodi
 
-	OnDraw()  chiama pDoc->env.GetCamera()->OnDraw();
+	PreCreateWindow() chiama:
+	// spostare a CGL::Init; per fare tutto li
+	pDoc->env.CreateRC(pDC->m_hDC);
+	// spostare a CGL::init; colora lo sfondo e crea le liste griglia e assi
+	pDoc->env.Init();
+
+	OnDraw()  chiama:
+	pDoc->env.GetCamera()->OnDraw();
 	da cambiare in  CGL::cgl.onDraw(&env); //passa il puntatore a env provvisoriamente !!
 	
