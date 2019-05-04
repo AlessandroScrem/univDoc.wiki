@@ -52,7 +52,8 @@ opengl sparse ovunque , correggere !!
 
 > **Metodi**
 - costruttore chiama costruttore Obj e collega il puntatore a Univ
-- OnSize chiamato da CsdiView OnSize() chiama gldAspect. Da spostare gl nella classe OGL.
+- OnSize chiamato da CsdiView OnSize() ;da CsdiView::OnPrint() ;da CMainFrame::OncameraChange() 
+  chiama gldAspect. Da spostare gl nella classe OGL.
 -Select() chiamato da LkSelect :: LMouse_Up() utilizza le gl per selezionere un oggetto e cambia lo stato dell Obj in active. Da spostare gl nella classe OGL.
 - CenterObj chiamato da env::CenterObj() aggiorna la posizione della camera per ri centrare l'oggetto  
 - virtual onDraw chiamato da CsdiView::OnDraw() aggiorna la camera gl, trasforma matrici gl chiama univ->Draw() per aggiornare le liste gl infine chiama univ->swapBuffers() Da spostare gl e liste , matrici nella classe OGL.  
