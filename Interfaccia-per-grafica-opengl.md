@@ -10,7 +10,7 @@
         CDC * pDC;
         LkUniv * univ; // quando inizializzare il puntatore?
         HDC      m_pDC;
-	HGLRC    m_hrc; // da spostare nella classe specifica opengl
+        HGLRC    m_hrc; // da spostare nella classe specifica opengl
 
        public: 
         // metodi diventeranno virtuali
@@ -28,7 +28,7 @@
 	void prepareCamera(CCamera* cam);	        // imposta le caratteristiche della camera opengl 
 	void prepareModel(Env* env);		        // ricalcola se necessario le liste modello prelevando i dati da univ->getvisible() 	
 	BOOL redraw();					// finalizza la visualizzazione e chiama swapbuffers()  se no c'è altro cambiare nome
-	void SetVieport(int width, int height);  // metodo privato 
+	void SetVieport(int width, int height);         // metodo privato 
 	void ClearBG();					// ridisegna il Background
         }
 
