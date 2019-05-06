@@ -2,29 +2,29 @@
 
 ### Univ 
 
-> E' il model : la lista degli oggetti presenti (dynarray) per ora 
-> Dovrà contenere la lista degli oggetti attivi / visibili /invisibili
-> Dovrà contenere  il pointer alla camera attiva (se esiste ) altrimenti  NULL 
+* E' il model : la lista degli oggetti presenti (dynarray) per ora 
+* Dovrà contenere la lista degli oggetti attivi / visibili /invisibili
+* Dovrà contenere  il pointer alla camera attiva (se esiste ) altrimenti  NULL 
 
 ### Env
 
-> E' il controller:  contiene le caratteristiche e i metodi  dell ambiente di visualizzazione grafica
-> colori di default model  CL CP active/unactive Toggle model  CL CP shade etc
-> Dovrà contenere il puntatore alle classi Action
-> Dovrà contenere il puntatore alle classi Camera
-> Dovrà contenere un puntatore alla classe CGL per utilizzare la view 
+* E' il controller:  contiene le caratteristiche e i metodi  dell ambiente di visualizzazione grafica
+     colori di default model  CL CP active/unactive Toggle model  CL CP shade etc
+* Dovrà contenere il puntatore alle classi Action
+* Dovrà contenere il puntatore alle classi Camera
+* Dovrà contenere un puntatore alla classe CGL per utilizzare la view 
 
 ### Action 
-> Sono le azioni che si possono compiere dall interfaccia grafica attraverso Env 
-> Selezione deselezione trasformazionei camera (forse sono da inserire nelle camere?)
-> Devono conoscere univ e CGL perche modificano lo stato del model e agiscono sulla grafica
+* Sono le azioni che si possono compiere dall interfaccia grafica attraverso Env 
+* Selezione deselezione trasformazionei camera (forse sono da inserire nelle camere?)
+* Devono conoscere univ e CGL perche modificano lo stato del model e agiscono sulla grafica
 
 ### CCamera 
-> Sono oggetti derivati da Obj appartenenti a univ all interno delle liste
-> Contengono le informazioni proprie delle camere.
+* Sono oggetti derivati da Obj appartenenti a univ all interno delle liste
+* Contengono le informazioni proprie delle camere.
 
 ### CGL
-> Si occupa di disegnare la view astraendo la libreria grafica utilizzata
-> Dovrà contenere le liste di visualizzazione oggetti per le opengl
-> Dovrà contenere un puntatore alla classe Env 
-> Se il model modifica gli oggetti; CGL deve ricalcolare le liste degli oggetti modificati
+* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
+* Dovrà contenere le liste di visualizzazione oggetti per le opengl
+* Dovrà contenere un puntatore alla classe Env 
+* Se il model modifica gli oggetti; CGL deve ricalcolare le liste degli oggetti modificati
