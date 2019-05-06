@@ -9,8 +9,7 @@
 ### Env
 
 > E' il controller:  contiene le caratteristiche e i metodi  dell ambiente di visualizzazione grafica
-> colori di default model  CL CP active/unactive
-> Toggle model  CL CP shade etc
+> colori di default model  CL CP active/unactive Toggle model  CL CP shade etc
 > Dovrà contenere il puntatore alle classi Action
 > Dovrà contenere il puntatore alle classi Camera
 > Dovrà contenere un puntatore alla classe CGL per utilizzare la view 
