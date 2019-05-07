@@ -6,18 +6,20 @@
 * Dovrà contenere la lista degli oggetti attivi / visibili /invisibili
 * Dovrà contenere  il pointer alla camera attiva (se esiste ) altrimenti  NULL 
 
-### Env
+### UEnv *nuova classe*
 
 * E' il controller:  contiene le caratteristiche e i metodi  dell ambiente di visualizzazione grafica
      colori di default model  CL CP active/unactive Toggle model  CL CP shade etc
 * Dovrà contenere il puntatore alle classi Action
 * Dovrà contenere il puntatore alle classi Camera
-* Dovrà contenere un puntatore alla classe CGL per utilizzare la view 
+* Dovrà contenere un puntatore alla classe CGL per utilizzare la view
 
 ### Action 
-* Sono le azioni che si possono compiere dall interfaccia grafica attraverso Env 
-* Selezione deselezione trasformazionei camera (forse sono da inserire nelle camere?)
+* Sono le azioni che si possono compiere dall interfaccia grafica
+* Selezione deselezione trasformazionei camera e oggetti
 * Devono conoscere univ e CGL perche modificano lo stato del model e agiscono sulla grafica
+* Passano il puntatore all oggetto da modificare con un puntatore Obj che verrà correttamente differenziato all 
+   interno il Metodo action.
 
 ### CCamera 
 * Sono oggetti derivati da Obj appartenenti a univ all interno delle liste
