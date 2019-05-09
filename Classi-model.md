@@ -1,4 +1,21 @@
-﻿## Univ
+﻿
+## Obj
+> **Variabili**
+ - pnt a univ
+> **Metodi**
+-   Costruttore memorizza il 
+-  virtual draw() draw2d() non è un draw !! Serve per ricreare le liste di visualizzazione   
+-   virtual drawselectbuffer()
+-   virtual bbox()  
+-   getnewid() crea un nuovo idarray per ogni nuovo obj 
+-   getobjstate() setobjstate()
+- getobjtype() chiamato da univ::select()
+-  remove id() chiamato dal distruttore 
+> **Note**
+Classe padre per tutti gli oggetti
+opengl sparse ovunque , correggere !!
+
+## Univ
 
 > **Variabili**
 - lista dynarray degli oggetti
