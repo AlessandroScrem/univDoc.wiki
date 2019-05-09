@@ -1,5 +1,17 @@
 # Documentazione classi univ
 
+### Obj
+* E' la classe base di ogni entità appartenente a univ
+* Contiene il puntatore a univ.
+
+### Nurbs
+* Sono oggetti derivati da Obj appartenenti a univ
+* E la classe interfaccia di tutte le entita di tipo nurbs (surface curve etc..)
+
+### CCamera 
+* Sono oggetti derivati da Obj appartenenti a univ
+* Contengono le informazioni proprie delle camere.
+
 ### Univ 
 
 * E' il model : la lista degli oggetti presenti (dynarray) per ora 
@@ -14,6 +26,12 @@
 * Dovrà contenere il puntatore alle classi Camera
 * Dovrà contenere un puntatore alla classe CGL per utilizzare la view
 
+### CGL *nuova classe*
+* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
+* Dovrà contenere le liste di visualizzazione opengl
+* Dovrà contenere un puntatore alla classe Env ? 
+* Se il model modifica gli oggetti; CGL deve essere in grado di ricalcolare le liste opengl modificate
+
 ### Action 
 * Sono le azioni che si possono compiere dall interfaccia grafica
 * Selezione deselezione trasformazionei camera e oggetti
@@ -21,12 +39,4 @@
 * Passano il puntatore all oggetto da modificare con un puntatore Obj che verrà correttamente differenziato all 
    interno il Metodo action.
 
-### CCamera 
-* Sono oggetti derivati da Obj appartenenti a univ all interno delle liste
-* Contengono le informazioni proprie delle camere.
 
-### CGL
-* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
-* Dovrà contenere le liste di visualizzazione oggetti per le opengl
-* Dovrà contenere un puntatore alla classe Env 
-* Se il model modifica gli oggetti; CGL deve ricalcolare le liste degli oggetti modificati
