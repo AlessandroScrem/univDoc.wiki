@@ -1,4 +1,4 @@
-# Documentazione classi univ
+# Descrizione classi univ
 
 ### Obj
 * E' la classe base di ogni entità appartenente a univ
@@ -26,17 +26,17 @@
 * Dovrà contenere il puntatore alle classi Camera
 * Dovrà contenere un puntatore alla classe CGL per utilizzare la view
 
-### CGL *nuova classe*
-* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
-* Dovrà contenere le liste di visualizzazione opengl
-* Dovrà contenere un puntatore alla classe Env ? 
-* Se il model modifica gli oggetti; CGL deve essere in grado di ricalcolare le liste opengl modificate
-
 ### Action 
 * Sono le azioni che si possono compiere dall interfaccia grafica
 * Selezione deselezione trasformazionei camera e oggetti
 * Devono conoscere univ e CGL perche modificano lo stato del model e agiscono sulla grafica
 * Passano il puntatore all oggetto da modificare con un puntatore Obj che verrà correttamente differenziato all 
    interno il Metodo action.
+
+### CGL *nuova classe*
+* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
+* Dovrà contenere le liste di visualizzazione opengl
+* Dovrà contenere un puntatore alla classe Env ? 
+* Se il model modifica gli oggetti; CGL deve essere in grado di ricalcolare le liste opengl modificate
 
 
