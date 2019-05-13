@@ -41,7 +41,7 @@ opengl sparse ovunque , correggere !!
    * CMainFrame::OncameraChange()
       `aggiorna aspetto camera Aspect`
 
--Select() chiamato da;
+- Select() chiamato da;
    * LkSelect :: LMouse_Up() utilizza le gl per selezionere un oggetto e cambia lo stato dell Obj in active. Da spostare gl nella classe OGL.
 
 - CenterObj chiamato da env::CenterObj() aggiorna la posizione della camera per ri centrare l'oggetto  
