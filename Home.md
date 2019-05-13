@@ -29,8 +29,9 @@
 ### Action 
 * Sono le azioni che si possono compiere dall interfaccia grafica
 * Selezione deselezione trasformazionei camera e oggetti
+* Gestisce undo e redo Camera (spostare la funzionalità in una classe specifica)
 * Devono conoscere univ e CGL perche modificano lo stato del model e agiscono sulla grafica
-* Passano il puntatore all oggetto da modificare con un puntatore Obj che verrà correttamente differenziato all 
+* Passano il puntatore all oggetto da modificare con un puntatore Obj che verrà deferenziato all 
    interno il Metodo action.
 
 ### CGL *nuova classe*
