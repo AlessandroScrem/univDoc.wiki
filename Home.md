@@ -22,17 +22,19 @@
 
 * E' il controller:  contiene le caratteristiche e i metodi  dell ambiente di visualizzazione grafica
      colori di default model  CL CP active/unactive Toggle model  CL CP shade etc
-* Dovrà contenere il puntatore alle classi Action
-* Dovrà contenere il puntatore alle classi Camera
-* Dovrà contenere un puntatore alla classe CGL per utilizzare la view
+* Contiene il puntatore alle classi Action
+* Contiene  il puntatore alle classi Camera
+* Contiene  un puntatore alla classe CGL per utilizzare la view (deve esere inizializzato alla costruzione)
+* Contiene  il puntatore alla classe univ (deve esere inizializzato alla costruzione)
 
 ### Action 
 * Sono le azioni che si possono compiere dall interfaccia grafica
 * Selezione deselezione trasformazionei camera e oggetti
 * Gestisce undo e redo Camera (spostare la funzionalità in una classe specifica)
 * Devono conoscere univ e CGL perche modificano lo stato del model e agiscono sulla grafica
-* Passano il puntatore all oggetto da modificare con un puntatore Obj che verrà deferenziato all 
-   interno il Metodo action.
+> Potrebbe ricevere  il puntatore all oggetto da modificare con un puntatore Obj che verrà deferenziato all 
+   interno il Metodo action stesso (esempio metodo Tumble-track-zoom- riceverà classe camera, metodo move riceve la classe 
+    Obj , etc..).
 
 ### CGL *nuova classe*
 * Si occupa di disegnare la view astraendo la libreria grafica utilizzata
