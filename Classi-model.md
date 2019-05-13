@@ -21,7 +21,7 @@ opengl sparse ovunque , correggere !!
 - lista dynarray degli oggetti
 - Contatore oggetti
 - Colori cl gm cp
- - Switch per disegnare cl gm cp 
+ - Switch visibile/invisibile cl gm cp 
 > **Metodi**
 - Draw() chiamato da activeCamera->Draw() chiama rebuildlist() se modificato altrimenti chiama CGLView::calllist()
 - Rebuildlist() per costruire le gllist chiamando obj->draw() tramite dynarray
