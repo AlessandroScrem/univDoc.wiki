@@ -38,10 +38,5 @@
    interno il Metodo action stesso (esempio metodo Tumble-track-zoom- riceverà classe camera, metodo move riceve la classe 
     Obj , etc..).
 
-### CGL *nuova classe*
-* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
-* Dovrà contenere le liste di visualizzazione opengl
-* Dovrà contenere un puntatore alla classe Env ? 
-* Se il model modifica gli oggetti; CGL deve essere in grado di ricalcolare le liste opengl modificate
 
 
