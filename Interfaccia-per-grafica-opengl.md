@@ -1,14 +1,10 @@
+### CGL *nuova classe*
+* Si occupa di disegnare la view astraendo la libreria grafica utilizzata
+* Dovrà contenere le liste di visualizzazione opengl
+* Dovrà contenere un puntatore alla classe Env ? 
+* Se il model modifica gli oggetti; CGL deve essere in grado di ricalcolare le liste opengl modificate
+* deve contenere metodi pubblici (interfaccia) di visualizzazione indipendentii dalla libreria grafica.
 
-## Modifica gerarchia chiamate metodo finestra onDraw():
-
-> **La nuova classe CGL:**
-> deve contenere metodi pubblici (interfaccia) di visualizzazione indipendentii dalla libreria grafica.
-
-> La univ camera non deve sapere come disegnare gli oggetti , deve solo
-> passare le proprie caratteristiche ad un metodo CGL per settare la gl
-> camera e fare tutto il resto.
-
-  
 
 
   
