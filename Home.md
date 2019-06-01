@@ -4,6 +4,11 @@
 * E' la classe base di ogni entità appartenente a univ
 * Contiene il puntatore a univ.
 
+### LkFactoryObj
+* E' la classe che crea (con il new)  le istanze  degli oggetti figli di LkObj
+* Riceve il puntatore a univ nel costruttore
+* Ritorna un reference all oggetto creato di tipo LkObj
+
 ### Nurbs
 * Sono oggetti derivati da Obj appartenenti a univ
 * E la classe interfaccia di tutte le entita di tipo nurbs (surface curve etc..)
